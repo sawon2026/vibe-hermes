@@ -51,3 +51,5 @@ Live URL ready
 MIT
 
 Made for vibe coders.
+
+<!-- YOLO badge unlock -->
