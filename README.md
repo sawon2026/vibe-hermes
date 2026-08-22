@@ -52,4 +52,4 @@ MIT
 
 Made for vibe coders.
 
-<!-- YOLO badge unlock -->
+<!-- Badge unlocks -->
